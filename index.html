@@ -67,6 +67,36 @@
       font-size: clamp(1rem, 2.5vw, 1.15rem);
       line-height: 1.7;
     }
+
+    .learning {
+      margin-top: 2.75rem;
+    }
+
+    h2 {
+      margin: 0 0 1rem;
+      font-size: 1rem;
+      font-weight: 700;
+    }
+
+    .topics {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .topics li {
+      padding: 0.65rem 1rem;
+      border: 1px solid #e8e3f7;
+      border-radius: 999px;
+      background: #f7f5ff;
+      color: #51477c;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
@@ -74,6 +104,15 @@
     <p class="eyebrow">A little introduction</p>
     <h1>Hi, I’m Akshaya<span class="wave" aria-hidden="true">👋</span></h1>
     <p class="intro">Welcome to my page.</p>
+    <section class="learning" aria-labelledby="learning-title">
+      <h2 id="learning-title">What I’m learning</h2>
+      <ul class="topics">
+        <li>Git and GitHub</li>
+        <li>AWS</li>
+        <li>Cloud</li>
+        <li>DevOps</li>
+      </ul>
+    </section>
   </main>
 </body>
 </html>
