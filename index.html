@@ -97,6 +97,36 @@
       font-size: 0.95rem;
       font-weight: 600;
     }
+
+    .about-link {
+      display: inline-flex;
+      width: 2.75rem;
+      height: 2.75rem;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2rem;
+      border: 1px solid #e8e3f7;
+      border-radius: 50%;
+      background: #f7f5ff;
+      color: #51477c;
+      transition: background-color 150ms ease, transform 150ms ease;
+    }
+
+    .about-link:hover {
+      transform: translateY(-2px);
+      background: #e8e2ff;
+    }
+
+    .about-link:focus-visible,
+    .home-link:focus-visible {
+      outline: 3px solid #7661c7;
+      outline-offset: 3px;
+    }
+
+    .about-link svg {
+      width: 1.35rem;
+      height: 1.35rem;
+    }
   </style>
 </head>
 <body>
@@ -113,6 +143,12 @@
         <li>DevOps</li>
       </ul>
     </section>
+    <a class="about-link" href="about.html" aria-label="About me">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="8" r="4"></circle>
+        <path d="M5 21v-2a7 7 0 0 1 14 0v2"></path>
+      </svg>
+    </a>
   </main>
 </body>
 </html>
