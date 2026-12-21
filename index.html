@@ -98,13 +98,19 @@
       font-weight: 600;
     }
 
-    .about-link {
+    .page-links {
+      display: flex;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-top: 2rem;
+    }
+
+    .page-link {
       display: inline-flex;
       width: 2.75rem;
       height: 2.75rem;
       align-items: center;
       justify-content: center;
-      margin-top: 2rem;
       border: 1px solid #e8e3f7;
       border-radius: 50%;
       background: #f7f5ff;
@@ -112,18 +118,18 @@
       transition: background-color 150ms ease, transform 150ms ease;
     }
 
-    .about-link:hover {
+    .page-link:hover {
       transform: translateY(-2px);
       background: #e8e2ff;
     }
 
-    .about-link:focus-visible,
+    .page-link:focus-visible,
     .home-link:focus-visible {
       outline: 3px solid #7661c7;
       outline-offset: 3px;
     }
 
-    .about-link svg {
+    .page-link svg {
       width: 1.35rem;
       height: 1.35rem;
     }
@@ -143,12 +149,20 @@
         <li>DevOps</li>
       </ul>
     </section>
-    <a class="about-link" href="about.html" aria-label="About me">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <circle cx="12" cy="8" r="4"></circle>
-        <path d="M5 21v-2a7 7 0 0 1 14 0v2"></path>
-      </svg>
-    </a>
+    <nav class="page-links" aria-label="More pages">
+      <a class="page-link" href="about.html" aria-label="About me">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M5 21v-2a7 7 0 0 1 14 0v2"></path>
+        </svg>
+      </a>
+      <a class="page-link" href="contact.html" aria-label="Contact me">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+          <path d="m3 7 9 6 9-6"></path>
+        </svg>
+      </a>
+    </nav>
   </main>
 </body>
 </html>
