@@ -42,7 +42,7 @@
       <header class="page-heading">
         <p class="eyebrow">Let’s connect</p>
         <h1 id="contact-title">Contact Me</h1>
-        <p class="page-lead">For a conversation or connection, you can reach me by email or find me on GitHub.</p>
+        <p class="page-lead">For a conversation or connection, send me a message or reach me by email or GitHub.</p>
       </header>
       <div class="contact-grid">
         <article class="contact-card">
@@ -75,6 +75,25 @@
           <p>Kanniyakumari</p>
         </article>
       </div>
+      <section class="contact-form-card" aria-labelledby="message-title">
+        <h2 id="message-title">Send me a message</h2>
+        <form data-contact-form>
+          <div class="form-field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          </div>
+          <div class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" maxlength="5000" required></textarea>
+          </div>
+          <button class="button button-primary" type="submit">Send message</button>
+          <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+        </form>
+      </section>
     </section>
   </main>
 

@@ -1,0 +1,7 @@
+__pycache__/
+*.pem
+.env
+aws/
+backend/contacts.db
+backend/contacts.db-shm
+backend/contacts.db-wal

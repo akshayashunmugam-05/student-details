@@ -14,6 +14,8 @@
   --accent: #4965dc;
   --accent-strong: #354fc5;
   --accent-soft: #eef1ff;
+  --danger: #b42318;
+  --danger-hover: #912018;
   --glow-blue: rgba(73, 101, 220, 0.11);
   --glow-green: rgba(35, 155, 132, 0.08);
   --shadow: 0 20px 60px rgba(27, 39, 73, 0.08);
@@ -30,6 +32,8 @@
   --accent: #9babff;
   --accent-strong: #bdc7ff;
   --accent-soft: #242d49;
+  --danger: #ffb4a9;
+  --danger-hover: #ffd2cc;
   --glow-blue: rgba(73, 101, 220, 0.17);
   --glow-green: rgba(35, 155, 132, 0.09);
   --shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
@@ -610,6 +614,216 @@ main {
   color: var(--accent-strong);
 }
 
+.contact-form-card {
+  max-width: 720px;
+  margin-top: 2rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  background: var(--surface);
+}
+
+.contact-form-card h2 {
+  margin: 0 0 1.5rem;
+  font-size: 1.35rem;
+}
+
+.contact-form-card form {
+  display: grid;
+  gap: 1.1rem;
+}
+
+.form-field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.form-field label {
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: var(--page);
+  color: var(--text);
+  font: inherit;
+}
+
+.form-field textarea {
+  resize: vertical;
+}
+
+.form-field input:focus-visible,
+.form-field textarea:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.contact-form-card button:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.form-status {
+  min-height: 1.5em;
+  margin: 0;
+  color: var(--muted);
+}
+
+.admin-main {
+  width: min(1120px, calc(100% - 3rem));
+  flex: 1;
+  margin: clamp(2.5rem, 7vw, 5rem) auto;
+}
+
+.admin-login-card,
+.admin-message-detail {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  background: var(--surface);
+}
+
+.admin-login-card {
+  width: min(100%, 480px);
+}
+
+.admin-login-card h2,
+.admin-toolbar h2 {
+  margin: 0 0 1.25rem;
+  font-size: 1.25rem;
+}
+
+.admin-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.admin-form input {
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: var(--page);
+  color: var(--text);
+  font: inherit;
+}
+
+.admin-form input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.admin-status,
+.admin-empty {
+  min-height: 1.5em;
+  margin: 0;
+  color: var(--muted);
+}
+
+.admin-dashboard {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.admin-toolbar {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.admin-toolbar h2 {
+  margin-bottom: 0.25rem;
+}
+
+.admin-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
+  align-items: start;
+  gap: 1rem;
+}
+
+.admin-message-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.admin-message-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: var(--surface);
+}
+
+.admin-message-summary {
+  display: grid;
+  min-width: 0;
+  gap: 0.25rem;
+}
+
+.admin-message-summary span,
+.admin-message-summary time,
+.admin-message-detail > p {
+  overflow-wrap: anywhere;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.admin-message-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.5rem;
+}
+
+.admin-message-actions .button {
+  min-height: 2.5rem;
+  padding: 0.55rem 0.8rem;
+}
+
+.admin-message-detail h3 {
+  margin: 0 0 0.75rem;
+  overflow-wrap: anywhere;
+}
+
+.admin-message-detail > p {
+  margin: 0.35rem 0;
+}
+
+.admin-message-body {
+  margin: 1.25rem 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  line-height: 1.65;
+}
+
+.button-danger {
+  border: 1px solid var(--danger);
+  background: var(--danger);
+  color: #fff;
+}
+
+.button-danger:hover {
+  border-color: var(--danger-hover);
+  background: var(--danger-hover);
+}
+
+[hidden] {
+  display: none !important;
+}
+
 .site-footer {
   display: flex;
   width: min(1120px, calc(100% - 3rem));
@@ -713,8 +927,14 @@ main {
   }
 
   .detail-grid,
-  .contact-grid {
+  .contact-grid,
+  .admin-workspace {
     grid-template-columns: 1fr;
+  }
+
+  .admin-message-item {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
 
