@@ -471,6 +471,67 @@ main {
   letter-spacing: -0.02em;
 }
 
+.devops-flow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.devops-step {
+  min-height: 190px;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  background: var(--surface);
+  box-shadow: 0 10px 32px rgba(27, 39, 73, 0.035);
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.devops-step:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+  box-shadow: var(--shadow);
+}
+
+.devops-step-number {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  margin-bottom: 1.25rem;
+  border-radius: 0.8rem;
+  background: var(--accent-soft);
+  color: var(--accent-strong);
+  font-size: 0.85rem;
+  font-weight: 750;
+}
+
+.devops-step h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.05rem;
+}
+
+.devops-step p,
+.devops-takeaway p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.devops-takeaway {
+  margin-top: 1.25rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1.2rem;
+  background:
+    radial-gradient(circle at 100% 0, var(--glow-blue), transparent 17rem),
+    var(--surface);
+}
+
+.devops-takeaway strong {
+  color: var(--text);
+}
+
 .page-content {
   padding: clamp(3.5rem, 8vw, 6.5rem) 0 5rem;
 }
@@ -868,6 +929,10 @@ main {
   .learning-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .devops-flow {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 720px) {
@@ -994,6 +1059,10 @@ main {
   .learning-grid {
     grid-template-columns: 1fr 1fr;
     gap: 0.65rem;
+  }
+
+  .devops-flow {
+    grid-template-columns: 1fr;
   }
 
   .learning-card {
